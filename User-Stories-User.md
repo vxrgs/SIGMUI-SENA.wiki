@@ -1,5 +1,6 @@
 | ID | Name | Description |
 |----|------|-----------|
+| [HU-00](HU-00-Home-Page) | Home Page | As a user, I want to explore the home page so that I can learn about PARKALIA and access its features. |
 | [HU-01](HU-01-User-Registration) | User Registration | As a user, I want to register in the system so that I can access the platform features. |
 | [HU-02](HU-02-Secure-Login) | Secure Login | As a user, I want to log in securely so that I can access my account. |
 | [HU-02.1](HU-02.1-Forgot-Password) | Forgot Password | As a user, I want to recover my password so that I can regain access to my account. |
